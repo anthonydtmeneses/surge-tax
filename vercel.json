@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/",             "destination": "/index.html" },
+    { "source": "/booking",      "destination": "/booking.html" },
+    { "source": "/confirmation", "destination": "/confirmation.html" }
+  ]
+}
